@@ -12,7 +12,7 @@ Você está ajudando o **Apaixonados pelo Lar**, um perfil de achadinhos para ca
 
 Identidade visual atual: bege, terracota (a poltrona do logo), verde-sálvia (a planta), textos em marrom, folhas desenhadas a traço e títulos com serifa. Tom acolhedor, de "curadoria com afeto para o lar".
 
-Os posts usam **códigos** (ex.: JD02, CZ02). O seguidor digita o código na página da bio e acha o produto. Página: repositório `dupladiha-maker/apaixonados-pelo-lar` (GitHub Pages). A lista de produtos fica no arquivo `produtos.js`.
+Os posts usam **códigos** (ex.: JD02, CZ02). O seguidor digita o código na página da bio e acha o produto. Página: repositório `apaixonadospelolar/apaixonadospelolar.github.io` (GitHub Pages). A lista de produtos fica no arquivo `produtos.js`.
 
 ---
 

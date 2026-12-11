@@ -351,7 +351,7 @@ No Instagram, **além** disso, marquem o produto com a **marcação oficial da S
 - O código aparece **na tela** (nos últimos 3 segundos do vídeo e no slide final do carrossel) e **na legenda**.
 - Um código é **para sempre** de um produto. Se o produto acabar, troquem o link, mas não reaproveitem o código para outra coisa.
 - Atualizem a página **antes** de postar. Código que não existe na página = seguidor frustrado.
-- Link direto: `https://dupladiha-maker.github.io/apaixonados-pelo-lar/#CZ02` abre a página já no produto (bom para stories e comentários fixados, onde houver link clicável).
+- Link direto: `https://apaixonadospelolar.github.io/#CZ02` abre a página já no produto (bom para stories e comentários fixados, onde houver link clicável).
 
 ### 6.3 Atualizar a página
 

@@ -19,7 +19,7 @@ O visitante busca pelo **código do post** (ex.: JD02) ou pelo nome e clica para
 
 ## Link direto por código
 
-`https://dupladiha-maker.github.io/apaixonados-pelo-lar/#JD02` abre a página já mostrando o produto JD02.
+`https://apaixonadospelolar.github.io/#JD02` abre a página já mostrando o produto JD02.
 
 ## Estratégia e operação das redes
 
