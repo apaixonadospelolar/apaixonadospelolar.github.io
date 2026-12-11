@@ -20,3 +20,8 @@ O visitante busca pelo **código do post** (ex.: JD02) ou pelo nome e clica para
 ## Link direto por código
 
 `https://dupladiha-maker.github.io/apaixonados-pelo-lar/#JD02` abre a página já mostrando o produto JD02.
+
+## Estratégia e operação das redes
+
+- [`docs/manual-de-operacao.md`](docs/manual-de-operacao.md): **manual principal**, com métodos (conta segura, conteúdo original, IA segura, escolha de produtos), roteiros, carrosséis, legendas, calendário, checklist e plano de crise.
+- [`docs/estudo-protecao-e-estrategia.md`](docs/estudo-protecao-e-estrategia.md): o estudo com as regras das plataformas e as fontes.
