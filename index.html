@@ -163,12 +163,12 @@ select{width:auto}
     <label for="sugt">Sobre o quê?<select id="sugt"><option>Produto que eu quero ver</option><option>Ideia de ambiente</option><option>Elogio</option><option>Problema com um produto</option><option>Outro</option></select></label>
     <label for="sugm">Mensagem<textarea id="sugm" maxlength="800" placeholder="Ex.: queria ideias para organizar um banheiro pequeno"></textarea></label>
     <label for="sugn">Seu nome (opcional)<input id="sugn" maxlength="60" autocomplete="given-name"></label>
-    <div class="row"><button type="button" class="btn ghost" id="sugx">Cancelar</button><button class="btn go" type="submit">Enviar</button></div>
+    <div class="row"><button type="button" class="btn ghost" id="sugx">Cancelar</button><button class="btn go" type="submit" id="sugs">Enviar</button></div>
   </form>
   <div class="sug" id="sugok" hidden>
-    <h2>Quase lá 🤎</h2>
-    <p class="ok" id="sugmsg"></p>
-    <div class="row"><a class="btn ghost" id="sugopen" href="#" target="_blank" rel="noopener">Abrir de novo</a><button type="button" class="btn go" onclick="this.closest('dialog').close()">Fechar</button></div>
+    <h2 id="sugk">Recebido! 🤎</h2>
+    <p class="ok" id="sugmsg" role="status"></p>
+    <div class="row"><a class="btn ghost" id="sugopen" href="#" target="_blank" rel="noopener" hidden>Abrir o Instagram</a><button type="button" class="btn go" onclick="this.closest('dialog').close()">Fechar</button></div>
   </div>
 </dialog>
 
@@ -241,10 +241,13 @@ const CFG=window.CONTATO||{};
 document.querySelectorAll('.sug-open').forEach(b=>b.addEventListener('click',()=>{sok.hidden=true;sf.hidden=false;dlg.showModal?dlg.showModal():dlg.setAttribute('open','')}));
 document.getElementById('sugx').addEventListener('click',()=>dlg.close());
 sf.addEventListener('submit',async e=>{e.preventDefault();const t=document.getElementById('sugt').value,m=document.getElementById('sugm').value.trim(),n=document.getElementById('sugn').value.trim();if(!m){document.getElementById('sugm').focus();return}
-const txt=`Sugestão para o Apaixonados pelo Lar\nTipo: ${t}\n${n?'Nome: '+n+'\n':''}Mensagem: ${m}`;
-let url;if(CFG.whatsapp){url='https://wa.me/'+String(CFG.whatsapp).replace(/\D/g,'')+'?text='+encodeURIComponent(txt)}else{url='https://ig.me/m/'+(CFG.instagram||'apaixonadospelolar_');try{await navigator.clipboard.writeText(txt)}catch(err){}}
-document.getElementById('sugopen').href=url;document.getElementById('sugmsg').textContent=CFG.whatsapp?'Abrimos o WhatsApp com a sua mensagem pronta. É só tocar em enviar.':'Copiamos a sua mensagem. No Direct do Instagram que abriu, é só colar e enviar.';
-sf.hidden=true;sok.hidden=false;const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()});
+const send=document.getElementById('sugs'),op=document.getElementById('sugopen'),msg=document.getElementById('sugmsg'),tit=document.getElementById('sugk');
+send.disabled=true;send.textContent='Enviando…';
+try{if(!CFG.formulario)throw 0;const C=CFG.campos;await fetch(CFG.formulario,{method:'POST',mode:'no-cors',body:new URLSearchParams({[C.tipo]:t,[C.mensagem]:m,[C.nome]:n})});
+tit.textContent='Recebido! 🤎';msg.textContent='Sua sugestão chegou pra gente. Muito obrigado pelo carinho!';op.hidden=true;sf.reset()}
+catch(err){try{await navigator.clipboard.writeText(`Sugestão para o Apaixonados pelo Lar\nTipo: ${t}\n${n?'Nome: '+n+'\n':''}Mensagem: ${m}`)}catch(e2){}
+tit.textContent='Não deu pra enviar';msg.textContent='Confira sua internet e tente de novo, ou mande a mensagem no nosso Instagram.';op.href='https://ig.me/m/'+(CFG.instagram||'apaixonadospelolar_');op.hidden=false}
+send.disabled=false;send.textContent='Enviar';sf.hidden=true;sok.hidden=false});
 chips();render();fromHash();addEventListener('hashchange',fromHash);
 }
 </script>
