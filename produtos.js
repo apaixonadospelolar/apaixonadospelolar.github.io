@@ -18,8 +18,8 @@
 window.CONTATO = { instagram: 'apaixonadospelolar_', whatsapp: '' };
 
 window.PRODUTOS = [
- {id:'cf01',k:'CF01',n:'Sofá-cama 3 lugares reclinável em linho',d:'Vira cama de casal. Espuma D-23, estrutura de madeira de reflorestamento, suporta 110 kg por pessoa.',c:'Sala',s:'shopee',url:'https://s.shopee.com.br/8Krm8MLli1',img:'fotos/cf01.jpg',mais:['fotos/cf01-medidas.jpg'],ic:'sofa',col:'#efdccb',f:1},
- {id:'bn01',k:'BN01',n:'Armário espelheira para banheiro com nichos',d:'Espelho com porta e prateleiras laterais. Cores: branco com amadeirado, branco ou preto.',c:'Banheiro',s:'shopee',url:'https://s.shopee.com.br/6AnHY7W52O',img:'fotos/bn01.jpg',mais:['fotos/bn01-branco.jpg','fotos/bn01-preto.jpg'],ic:'org',col:'#e3ddd4'},
- {id:'bn02',k:'BN02',n:'Prateleira de alumínio para banheiro (preta)',d:'Organizador de parede para box e pia. Modelos reto e de canto.',c:'Banheiro',s:'shopee',url:'https://s.shopee.com.br/60TrLoWiNN',img:'fotos/bn02.jpg',mais:['fotos/bn02-canto.jpg'],ic:'org',col:'#dde3dc'},
- {id:'cf02',k:'CF02',n:'Guarda-roupa com bicama de solteiro',d:'Cama com auxiliar, armário e nichos. 240 × 183 cm. Colchões 188 × 88 e 188 × 78 cm.',c:'Quarto',s:'shopee',url:'https://s.shopee.com.br/8AYLw3MP30',img:'fotos/cf02.jpg',mais:['fotos/cf02-medidas.jpg'],ic:'sofa',col:'#efe6da'}
+ {id:'cf01',k:'CF01',n:'Sofá-cama Esther 3 lugares reclinável em linho',d:'Vira cama de casal. Espuma D-23, estrutura de madeira de reflorestamento, suporta 110 kg por pessoa.',c:'Sala',s:'shopee',url:'https://s.shopee.com.br/8AYLw3MP30',img:'fotos/cf01.jpg',mais:['fotos/cf01-medidas.jpg'],ic:'sofa',col:'#efdccb',f:1},
+ {id:'bn01',k:'BN01',n:'Armário espelheira Cleópatra com porta',d:'Espelho com porta e prateleiras laterais. Cores: branco com amadeirado, branco ou preto.',c:'Banheiro',s:'shopee',url:'https://s.shopee.com.br/6AnHY7W52O',img:'fotos/bn01.jpg',mais:['fotos/bn01-branco.jpg','fotos/bn01-preto.jpg'],ic:'org',col:'#e3ddd4'},
+ {id:'bn02',k:'BN02',n:'Prateleira porta-shampoo com adesivo',d:'Fixa sem furar a parede. Para box, pia ou cozinha. Modelos reto e de canto.',c:'Banheiro',s:'shopee',url:'https://s.shopee.com.br/60TrLoWiNN',img:'fotos/bn02.jpg',mais:['fotos/bn02-canto.jpg'],ic:'org',col:'#dde3dc'},
+ {id:'cf02',k:'CF02',n:'Bicama Multimóveis com guarda-roupa 3 portas (1909)',d:'Cama com auxiliar, armário e nichos. 240 × 183 cm. Colchões 188 × 88 e 188 × 78 cm.',c:'Quarto',s:'shopee',url:'https://s.shopee.com.br/8Krm8MLli1',img:'fotos/cf02.jpg',mais:['fotos/cf02-medidas.jpg'],ic:'sofa',col:'#efe6da'}
 ];
