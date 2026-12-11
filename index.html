@@ -35,6 +35,23 @@ h1{font:800 clamp(30px,5vw,46px)/1.05 Lora,Georgia,serif;letter-spacing:-.02em;m
 .soc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;position:relative}
 .soc a{background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:99px;font-weight:600;font-size:14px}
 .soc a:hover{border-color:var(--blue);color:var(--blue)}
+.soc button{background:var(--blue);border:0;color:#fff;padding:8px 14px;border-radius:99px;font:700 14px Nunito,sans-serif;cursor:pointer;min-height:38px}
+.ask{font:700 16px Nunito,sans-serif!important;color:var(--blue)}
+.more{position:absolute;bottom:10px;right:10px;background:#000a;color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:99px;pointer-events:none}
+.card .pic img,.feat .pic img{cursor:pointer}
+[hidden]{display:none!important}
+dialog{border:0;border-radius:20px;padding:0;max-width:min(520px,calc(100vw - 32px));width:100%;background:var(--card);color:var(--ink);box-shadow:0 20px 60px #0005}
+dialog::backdrop{background:#2a1a12aa}
+.sug{padding:22px;display:flex;flex-direction:column;gap:12px}
+.sug h2{margin:0;font:700 26px/1.1 Lora,Georgia,serif}
+.sug p{margin:0;color:var(--mut);font-size:15px}
+.sug label{font-weight:700;font-size:14px;display:flex;flex-direction:column;gap:6px}
+.sug textarea{font:16px Nunito,sans-serif;min-height:110px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg);color:var(--ink);resize:vertical}
+.sug select,.sug input{width:100%;background:var(--bg)}
+.sug .row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.sug .row .btn{flex:0 1 auto;padding:0 18px}
+.ghost{background:var(--blue2);color:var(--ink)}
+.ok{background:#e4ead9;color:#33402a;border-radius:12px;padding:10px 12px;font-size:14px}
 .feat{margin-top:-72px;position:relative;background:var(--card);border-radius:22px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 30px #4a2c201a}
 .feat .pic{min-height:280px;display:grid}
 .feat .pic svg{width:100%;height:100%}
@@ -100,10 +117,10 @@ select{width:auto}
       </div>
     </div>
     <nav class="soc" aria-label="Redes sociais">
-      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://whatsapp.com/channel/" target="_blank" rel="noopener">Grupo de ofertas</a>
+      <a href="https://www.instagram.com/apaixonadospelolar_/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/profile.php?id=61597042655607" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@apaixonadospelola6" target="_blank" rel="noopener">TikTok</a>
+      <button type="button" class="sug-open">Enviar sugestão</button>
     </nav>
     <ol class="how">
       <li><b>1.</b> Viu no post? Pegue o código (ex.: JD02)</li>
@@ -138,8 +155,23 @@ select{width:auto}
     <p>Feito com muito afeto pelo lar. Sugestões de achados? Chama a gente no Instagram, Facebook ou TikTok.</p>
   </div>
 </footer>
-<p class="note">Produtos, preços e links desta versão são exemplos para demonstração.</p>
+<p class="note">Fotos ilustrativas dos anúncios. Confira cores, medidas e preço atualizado na loja antes de comprar.</p>
 <div class="toast" id="toast" role="status"></div>
+<dialog id="sug" aria-labelledby="sugh">
+  <form class="sug" id="sugf">
+    <h2 id="sugh">Envie sua sugestão</h2>
+    <p>Quer ver algum produto, ideia de ambiente ou tem um recado pra gente? Conta aqui.</p>
+    <label for="sugt">Sobre o quê?<select id="sugt"><option>Produto que eu quero ver</option><option>Ideia de ambiente</option><option>Elogio</option><option>Problema com um produto</option><option>Outro</option></select></label>
+    <label for="sugm">Mensagem<textarea id="sugm" maxlength="800" placeholder="Ex.: queria ideias para organizar um banheiro pequeno"></textarea></label>
+    <label for="sugn">Seu nome (opcional)<input id="sugn" maxlength="60" autocomplete="given-name"></label>
+    <div class="row"><button type="button" class="btn ghost" id="sugx">Cancelar</button><button class="btn go" type="submit">Enviar</button></div>
+  </form>
+  <div class="sug" id="sugok" hidden>
+    <h2>Quase lá 🤎</h2>
+    <p class="ok" id="sugmsg"></p>
+    <div class="row"><a class="btn ghost" id="sugopen" href="#" target="_blank" rel="noopener">Abrir de novo</a><button type="button" class="btn go" onclick="this.closest('dialog').close()">Fechar</button></div>
+  </div>
+</dialog>
 
 <script src="produtos.js"></script>
 <script>
@@ -149,7 +181,9 @@ const NA={shopee:'na Shopee',ml:'no Mercado Livre',amazon:'na Amazon'};
 const P=window.PRODUTOS||[];
 const esc=v=>String(v).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const pct=x=>Math.round((1-x.p/x.o)*100);
+const pct=x=>x.p&&x.o?Math.round((1-x.p/x.o)*100):0;
+const price=x=>x.p?`<b>${brl(x.p)}</b>${x.o?`<s>${brl(x.o)}</s>`:''}`:`<b class="ask">Ver preço na loja</b>`;
+const pics=x=>[x.img,...(x.mais||[])].filter(Boolean);
 const shade=(h,k)=>{const n=parseInt(h.slice(1),16);const f=c=>Math.max(0,Math.min(255,Math.round(c*k)));return'#'+[n>>16,n>>8&255,n&255].map(c=>f(c).toString(16).padStart(2,'0')).join('')};
 const ICON={
  sofa:c=>`<rect x="34" y="62" width="132" height="44" rx="14" fill="#b8613b"/><rect x="34" y="62" width="132" height="14" rx="7" fill="#c9774f"/><rect x="26" y="86" width="148" height="34" rx="10" fill="#a9552f"/><rect x="40" y="90" width="58" height="18" rx="7" fill="#c9774f"/><rect x="102" y="90" width="58" height="18" rx="7" fill="#c9774f"/><rect x="20" y="78" width="20" height="46" rx="8" fill="#9c4e2d"/><rect x="160" y="78" width="20" height="46" rx="8" fill="#9c4e2d"/><path d="M40 124l-4 12M160 124l4 12" stroke="#4a2c20" stroke-width="5" stroke-linecap="round"/>`,
@@ -177,7 +211,7 @@ const btns=x=>`<div class="acts"><a class="btn go" href="${esc(x.url)}" target="
 
 const fx=P.find(x=>x.f)||P[0];
 if(!fx){document.getElementById('feat').remove()}else
-document.getElementById('feat').innerHTML=`<div class="pic">${art(fx)}</div><div class="txt"><span class="tag">Achado do dia · ${pct(fx)}% off · Código ${esc(fx.k)}</span><h2>${esc(fx.n)}</h2><p>${esc(fx.d)} Vendido ${NA[fx.s]}.</p><div class="pr"><b>${brl(fx.p)}</b><s>${brl(fx.o)}</s></div>${btns(fx)}</div>`;
+document.getElementById('feat').innerHTML=`<div class="pic" data-id="${esc(fx.id)}">${art(fx)}</div><div class="txt"><span class="tag">Achado do dia${pct(fx)?` · ${pct(fx)}% off`:''} · Código ${esc(fx.k)}</span><h2>${esc(fx.n)}</h2><p>${esc(fx.d)} Vendido ${NA[fx.s]}.</p><div class="pr">${price(fx)}</div>${btns(fx)}</div>`;
 
 let st='all',cat='Todas';
 const stEl=document.getElementById('stores'),catEl=document.getElementById('cats'),grid=document.getElementById('grid'),q=document.getElementById('q'),ord=document.getElementById('ord');
@@ -190,9 +224,9 @@ const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const render=()=>{
   const t=norm(q.value.trim());
   let L=P.filter(x=>(st==='all'||x.s===st)&&(cat==='Todas'||x.c===cat)&&(!t||norm(x.k+' '+x.n+' '+x.d+' '+x.c).includes(t)));
-  if(ord.value==='menor')L=[...L].sort((a,b)=>a.p-b.p);
+  if(ord.value==='menor')L=[...L].sort((a,b)=>(a.p||1e9)-(b.p||1e9));
   if(ord.value==='desc')L=[...L].sort((a,b)=>pct(b)-pct(a));
-  grid.innerHTML=L.length?L.map(x=>`<article class="card"><div class="pic">${art(x)}<span class="off">-${pct(x)}%</span><span class="st ${x.s}">${STORES[x.s]}</span></div><div class="body"><span class="code">Código ${esc(x.k)}</span><h3>${esc(x.n)}</h3><p class="d">${esc(x.d)}</p><div class="pr"><b>${brl(x.p)}</b><s>${brl(x.o)}</s></div>${btns(x)}</div></article>`).join('')
+  grid.innerHTML=L.length?L.map(x=>`<article class="card"><div class="pic" data-id="${esc(x.id)}">${art(x)}${pct(x)?`<span class="off">-${pct(x)}%</span>`:''}${pics(x).length>1?`<span class="more">1/${pics(x).length} · toque</span>`:''}<span class="st ${x.s}">${STORES[x.s]}</span></div><div class="body"><span class="code">Código ${esc(x.k)}</span><h3>${esc(x.n)}</h3><p class="d">${esc(x.d)}</p><div class="pr">${price(x)}</div>${btns(x)}</div></article>`).join('')
    :`<p class="empty">Nenhum produto encontrado. Tente outra busca ou loja.</p>`;
 };
 const toastEl=document.getElementById('toast');let tt;
@@ -202,6 +236,16 @@ catEl.addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)re
 q.addEventListener('input',render);ord.addEventListener('change',render);
 document.addEventListener('click',async e=>{const b=e.target.closest('.cp');if(!b)return;const x=P.find(p=>p.id===b.dataset.id);try{await navigator.clipboard.writeText(x.url);toast('Link copiado!')}catch(err){toast('Não deu pra copiar aqui')}});
 const fromHash=()=>{const h=decodeURIComponent(location.hash.slice(1));if(h&&P.some(x=>x.k.toLowerCase()===h.toLowerCase())){q.value=h.toUpperCase();render();document.querySelector('.bar').scrollIntoView()}};
+document.addEventListener('click',e=>{const pc=e.target.closest('.pic[data-id]');if(!pc||!e.target.matches('img'))return;const x=P.find(p=>p.id===pc.dataset.id);const L=pics(x);if(L.length<2)return;const i=(L.indexOf(e.target.getAttribute('src'))+1)%L.length;e.target.src=L[i];const m=pc.querySelector('.more');if(m)m.textContent=`${i+1}/${L.length} · toque`});
+const dlg=document.getElementById('sug'),sf=document.getElementById('sugf'),sok=document.getElementById('sugok');
+const CFG=window.CONTATO||{};
+document.querySelectorAll('.sug-open').forEach(b=>b.addEventListener('click',()=>{sok.hidden=true;sf.hidden=false;dlg.showModal?dlg.showModal():dlg.setAttribute('open','')}));
+document.getElementById('sugx').addEventListener('click',()=>dlg.close());
+sf.addEventListener('submit',async e=>{e.preventDefault();const t=document.getElementById('sugt').value,m=document.getElementById('sugm').value.trim(),n=document.getElementById('sugn').value.trim();if(!m){document.getElementById('sugm').focus();return}
+const txt=`Sugestão para o Apaixonados pelo Lar\nTipo: ${t}\n${n?'Nome: '+n+'\n':''}Mensagem: ${m}`;
+let url;if(CFG.whatsapp){url='https://wa.me/'+String(CFG.whatsapp).replace(/\D/g,'')+'?text='+encodeURIComponent(txt)}else{url='https://ig.me/m/'+(CFG.instagram||'apaixonadospelolar_');try{await navigator.clipboard.writeText(txt)}catch(err){}}
+document.getElementById('sugopen').href=url;document.getElementById('sugmsg').textContent=CFG.whatsapp?'Abrimos o WhatsApp com a sua mensagem pronta. É só tocar em enviar.':'Copiamos a sua mensagem. No Direct do Instagram que abriu, é só colar e enviar.';
+sf.hidden=true;sok.hidden=false;const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove()});
 chips();render();fromHash();addEventListener('hashchange',fromHash);
 }
 </script>
