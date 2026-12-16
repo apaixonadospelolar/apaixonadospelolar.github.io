@@ -22,11 +22,11 @@ window.CONTATO = {
  campos: { tipo: 'entry.2145786376', mensagem: 'entry.809085790', nome: 'entry.352388481' }
 };
 
-// Preços conferidos na Shopee em 15/12/2026. Ofertas relâmpago que acabam às 23h59 de 15/12: BN02, BN03, CZ07, OR03, QT02, QT03, CB02, JD01 e PS02 (conferir depois).
+// Preços das ofertas relâmpago conferidos na Shopee em 16/12/2026. Acabam às 23h59 de 16/12: BN02, BN03, CZ07, OR03, QT02, QT03, CB02, JD01 e PS02 (conferir depois).
 window.PRODUTOS = [
  {id:'cf01',k:'CF01',n:'Sofá-cama Esther 3 lugares reclinável em linho',d:'Vira cama de casal. Espuma D-23, estrutura de madeira de reflorestamento, suporta 110 kg por pessoa.',c:'Sala',s:'shopee',p:1217.16,de:1,pix:1,url:'https://s.shopee.com.br/8AYLw3MP30',img:'fotos/cf01.jpg',mais:['fotos/cf01-medidas.jpg'],ic:'sofa',col:'#efdccb',f:1},
  {id:'bn01',k:'BN01',n:'Armário espelheira Cleópatra com porta',d:'Espelho com porta e prateleiras laterais. Cores: branco com amadeirado, branco ou preto.',c:'Banheiro',s:'shopee',p:123.49,de:1,pix:1,url:'https://s.shopee.com.br/6AnHY7W52O',img:'fotos/bn01.jpg',mais:['fotos/bn01-branco.jpg','fotos/bn01-preto.jpg'],ic:'org',col:'#e3ddd4'},
- {id:'bn02',k:'BN02',n:'Prateleira porta-shampoo com adesivo',d:'Fixa sem furar a parede. Para box, pia ou cozinha. Modelos reto e de canto.',c:'Banheiro',s:'shopee',p:12.50,de:1,url:'https://s.shopee.com.br/60TrLoWiNN',img:'fotos/bn02.jpg',mais:['fotos/bn02-canto.jpg'],ic:'org',col:'#dde3dc'},
+ {id:'bn02',k:'BN02',n:'Prateleira porta-shampoo com adesivo',d:'Fixa sem furar a parede. Para box, pia ou cozinha. Modelos reto e de canto.',c:'Banheiro',s:'shopee',p:12.50,de:1,url:'https://s.shopee.com.br/8KruK95vpu',img:'fotos/bn02.jpg',mais:['fotos/bn02-canto.jpg'],ic:'org',col:'#dde3dc'},
  {id:'cf02',k:'CF02',n:'Bicama Multimóveis com guarda-roupa 3 portas (1909)',d:'Cama com auxiliar, armário e nichos. 240 × 183 cm. Colchões 188 × 88 e 188 × 78 cm.',c:'Quarto',s:'shopee',p:981.64,pix:1,url:'https://s.shopee.com.br/8Krm8MLli1',img:'fotos/cf02.jpg',mais:['fotos/cf02-medidas.jpg'],ic:'sofa',col:'#efe6da'},
  {id:'sl01',k:'SL01',n:'Espelho orgânico Flame',d:'Sem moldura a partir de R$ 44. Com moldura de couro a partir de R$ 89. De 50 × 25 a 100 × 35 cm.',c:'Sala',s:'shopee',p:44,de:1,url:'https://s.shopee.com.br/70MUiMZ5Ba',img:'fotos/sl01.jpg',mais:['fotos/sl01-moldura.jpg'],ic:'org',col:'#efdccb'},
 
