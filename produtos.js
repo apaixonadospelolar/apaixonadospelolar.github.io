@@ -22,7 +22,7 @@ window.CONTATO = {
  campos: { tipo: 'entry.2145786376', mensagem: 'entry.809085790', nome: 'entry.352388481' }
 };
 
-// Preços das ofertas relâmpago conferidos na Shopee em 16/12/2026. Acabam às 23h59 de 16/12: BN02, BN03, CZ07, OR03, QT02, QT03, CB02, JD01 e PS02 (conferir depois).
+// Preços das ofertas relâmpago conferidos na Shopee em 17/12/2026. QT02 e PS02 saíram da oferta. Acabam às 23h59 de 17/12: BN02, BN03, CZ07, OR03, QT03, CB02 e JD01 (conferir depois).
 window.PRODUTOS = [
  {id:'cf01',k:'CF01',n:'Sofá-cama Esther 3 lugares reclinável em linho',d:'Vira cama de casal. Espuma D-23, estrutura de madeira de reflorestamento, suporta 110 kg por pessoa.',c:'Sala',s:'shopee',p:1217.16,de:1,pix:1,url:'https://s.shopee.com.br/8AYLw3MP30',img:'fotos/cf01.jpg',mais:['fotos/cf01-medidas.jpg'],ic:'sofa',col:'#efdccb',f:1},
  {id:'bn01',k:'BN01',n:'Armário espelheira Cleópatra com porta',d:'Espelho com porta e prateleiras laterais. Cores: branco com amadeirado, branco ou preto.',c:'Banheiro',s:'shopee',p:123.49,de:1,pix:1,url:'https://s.shopee.com.br/6AnHY7W52O',img:'fotos/bn01.jpg',mais:['fotos/bn01-branco.jpg','fotos/bn01-preto.jpg'],ic:'org',col:'#e3ddd4'},
@@ -48,7 +48,7 @@ window.PRODUTOS = [
 
  // Quarto
  {id:'qt01',k:'QT01',n:'Kit colcha casal box com 2 fronhas',d:'3 peças com babado e várias estampas para escolher.',c:'Quarto',s:'shopee',p:49.99,url:'https://s.shopee.com.br/1CeI7rqAy',img:'fotos/qt01.jpg',ic:'almofada',col:'#efe6da'},
- {id:'qt02',k:'QT02',n:'Jogo de lençol 400 fios toque acetinado',d:'Do berço ao king, em várias cores. Tecido de poliéster.',c:'Quarto',s:'shopee',p:15.89,de:1,url:'https://s.shopee.com.br/4fyTqiDKRH',img:'fotos/qt02.jpg',ic:'almofada',col:'#efe6da'},
+ {id:'qt02',k:'QT02',n:'Jogo de lençol 400 fios toque acetinado',d:'Do berço ao king, em várias cores. Tecido de poliéster.',c:'Quarto',s:'shopee',p:38.90,de:1,url:'https://s.shopee.com.br/4fyTqiDKRH',img:'fotos/qt02.jpg',ic:'almofada',col:'#efe6da'},
  {id:'qt03',k:'QT03',n:'Cortina blackout 2,20 × 1,30 m',d:'Ajuda a barrar a luz no quarto ou na sala. Várias cores.',c:'Quarto',s:'shopee',p:30.90,de:1,url:'https://s.shopee.com.br/20xifowg9h',img:'fotos/qt03.jpg',ic:'toalha',col:'#efe6da'},
  {id:'qt04',k:'QT04',n:'Protetor de colchão impermeável',d:'Com elástico em toda a volta. Do mini berço ao king, em várias cores.',c:'Quarto',s:'shopee',p:23.90,de:1,url:'https://s.shopee.com.br/7AfuufYRqd',img:'fotos/qt04.jpg',mais:['fotos/qt04-liquido.jpg'],ic:'almofada',col:'#efe6da'},
 
@@ -78,7 +78,7 @@ window.PRODUTOS = [
  {id:'fe01',k:'FE01',n:'Jogo de chave catraca 40 ou 46 peças',d:'Maleta completa para reparos em casa e no carro.',c:'Ferramentas',s:'shopee',p:29.90,de:1,url:'https://s.shopee.com.br/5fqpnZpdME',img:'fotos/fe01.jpg',ic:'catraca',col:'#e3ddd4'},
  {id:'fe02',k:'FE02',n:'Parafusadeira e furadeira Nakasaki 25V',d:'Sem fio, com 1 bateria, acessórios e maleta.',c:'Ferramentas',s:'shopee',p:95.99,url:'https://s.shopee.com.br/5VXPbGqGhB',img:'fotos/fe02.jpg',ic:'catraca',col:'#e3ddd4'},
  {id:'ps01',k:'PS01',n:'Kit pesca traíra completo',d:'Com anzóis, chumbos, cabos de aço e boias.',c:'Pesca',s:'shopee',p:21.99,url:'https://s.shopee.com.br/8fURN6dOdv',img:'fotos/ps01.jpg',ic:'org',col:'#dde3dc'},
- {id:'ps02',k:'PS02',n:'Kit de pesca duplo com 2 varas',d:'2 varas telescópicas, 2 molinetes e acessórios.',c:'Pesca',s:'shopee',p:99.98,url:'https://s.shopee.com.br/8VB1Ane1yu',img:'fotos/ps02.jpg',ic:'org',col:'#dde3dc'},
+ {id:'ps02',k:'PS02',n:'Kit de pesca duplo com 2 varas',d:'2 varas telescópicas, 2 molinetes e acessórios.',c:'Pesca',s:'shopee',p:162.48,url:'https://s.shopee.com.br/8VB1Ane1yu',img:'fotos/ps02.jpg',ic:'org',col:'#dde3dc'},
  {id:'ps03',k:'PS03',n:'Kit de pesca completo com vara 1,70 m',d:'1 vara, 1 molinete e acessórios.',c:'Pesca',s:'shopee',p:59.99,url:'https://s.shopee.com.br/8KrayUefJt',img:'fotos/ps03.jpg',ic:'org',col:'#dde3dc'},
  {id:'jn01',k:'JN01',n:'Kit 3 calças jeans masculinas skinny',d:'Com elastano. Escolha a combinação de cores e o tamanho na loja.',c:'Moda',s:'shopee',p:135.99,url:'https://s.shopee.com.br/5fqvZ47ZAa',img:'fotos/jn01.jpg',ic:'mochila',col:'#e3ddd4'}
 ];
