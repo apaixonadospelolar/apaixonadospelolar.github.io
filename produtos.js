@@ -22,7 +22,7 @@ window.CONTATO = {
  campos: { tipo: 'entry.2145786376', mensagem: 'entry.809085790', nome: 'entry.352388481' }
 };
 
-// Preços das ofertas relâmpago conferidos na Shopee em 17/12/2026. QT02 e PS02 saíram da oferta. Acabam às 23h59 de 17/12: BN02, BN03, CZ07, OR03, QT03, CB02 e JD01 (conferir depois).
+// Preços conferidos na Shopee em 17/12/2026 às 22h. BN03 saiu da oferta (R$ 94,91 no Pix). Ofertas relâmpago que acabam às 23h59 de 17/12: BN02, CZ07, OR03, QT03, CB02 e JD01 (conferir depois).
 window.PRODUTOS = [
  {id:'cf01',k:'CF01',n:'Sofá-cama Esther 3 lugares reclinável em linho',d:'Vira cama de casal. Espuma D-23, estrutura de madeira de reflorestamento, suporta 110 kg por pessoa.',c:'Sala',s:'shopee',p:1217.16,de:1,pix:1,url:'https://s.shopee.com.br/8AYLw3MP30',img:'fotos/cf01.jpg',mais:['fotos/cf01-medidas.jpg'],ic:'sofa',col:'#efdccb',f:1},
  {id:'bn01',k:'BN01',n:'Armário espelheira Cleópatra com porta',d:'Espelho com porta e prateleiras laterais. Cores: branco com amadeirado, branco ou preto.',c:'Banheiro',s:'shopee',p:123.49,de:1,pix:1,url:'https://s.shopee.com.br/6AnHY7W52O',img:'fotos/bn01.jpg',mais:['fotos/bn01-branco.jpg','fotos/bn01-preto.jpg'],ic:'org',col:'#e3ddd4'},
@@ -49,11 +49,11 @@ window.PRODUTOS = [
  // Quarto
  {id:'qt01',k:'QT01',n:'Kit colcha casal box com 2 fronhas',d:'3 peças com babado e várias estampas para escolher.',c:'Quarto',s:'shopee',p:49.99,url:'https://s.shopee.com.br/1CeI7rqAy',img:'fotos/qt01.jpg',ic:'almofada',col:'#efe6da'},
  {id:'qt02',k:'QT02',n:'Jogo de lençol 400 fios toque acetinado',d:'Do berço ao king, em várias cores. Tecido de poliéster.',c:'Quarto',s:'shopee',p:38.90,de:1,url:'https://s.shopee.com.br/4fyTqiDKRH',img:'fotos/qt02.jpg',ic:'almofada',col:'#efe6da'},
- {id:'qt03',k:'QT03',n:'Cortina blackout 2,20 × 1,30 m',d:'Ajuda a barrar a luz no quarto ou na sala. Várias cores.',c:'Quarto',s:'shopee',p:30.90,de:1,url:'https://s.shopee.com.br/20xifowg9h',img:'fotos/qt03.jpg',ic:'toalha',col:'#efe6da'},
+ {id:'qt03',k:'QT03',n:'Cortina blackout 2,20 × 1,30 m',d:'Ajuda a barrar a luz no quarto ou na sala. Várias cores.',c:'Quarto',s:'shopee',p:35.90,de:1,url:'https://s.shopee.com.br/20xifowg9h',img:'fotos/qt03.jpg',ic:'toalha',col:'#efe6da'},
  {id:'qt04',k:'QT04',n:'Protetor de colchão impermeável',d:'Com elástico em toda a volta. Do mini berço ao king, em várias cores.',c:'Quarto',s:'shopee',p:23.90,de:1,url:'https://s.shopee.com.br/7AfuufYRqd',img:'fotos/qt04.jpg',mais:['fotos/qt04-liquido.jpg'],ic:'almofada',col:'#efe6da'},
 
  // Banheiro
- {id:'bn03',k:'BN03',n:'Kit 4 toalhas de banho 100% algodão',d:'70 × 130 cm. As cores vão sortidas, conforme o estoque da loja.',c:'Banheiro',s:'shopee',p:69.90,url:'https://s.shopee.com.br/9V3jbc84GU',img:'fotos/bn03.jpg',ic:'toalha',col:'#e3ddd4'},
+ {id:'bn03',k:'BN03',n:'Kit 4 toalhas de banho 100% algodão',d:'70 × 130 cm. As cores vão sortidas, conforme o estoque da loja.',c:'Banheiro',s:'shopee',p:99.90,url:'https://s.shopee.com.br/9V3jbc84GU',img:'fotos/bn03.jpg',ic:'toalha',col:'#e3ddd4'},
  {id:'bn04',k:'BN04',n:'Kit escova sanitária com base e 8 esponjas',d:'Refil descartável. Para usar na parede ou no chão. Na loja, escolha "Escova+Base+8 Esponja".',c:'Banheiro',s:'shopee',p:49.90,url:'https://s.shopee.com.br/4fyTqmpist',img:'fotos/bn04.jpg',ic:'mop',col:'#e3ddd4'},
 
  // Organização
