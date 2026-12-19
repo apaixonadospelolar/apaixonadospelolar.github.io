@@ -22,7 +22,7 @@ window.CONTATO = {
  campos: { tipo: 'entry.2145786376', mensagem: 'entry.809085790', nome: 'entry.352388481' }
 };
 
-// Preços conferidos na Shopee em 17/12/2026 às 22h. BN03 saiu da oferta (R$ 94,91 no Pix). Ofertas relâmpago que acabam às 23h59 de 17/12: BN02, CZ07, OR03, QT03, CB02 e JD01 (conferir depois).
+// Preços conferidos na Shopee em 18/12/2026 às 21h40. CB02 entra em oferta relâmpago às 00h de 19/12 (conferir). CZ08: só a cor Colorido em estoque.
 window.PRODUTOS = [
  {id:'cf01',k:'CF01',n:'Sofá-cama Esther 3 lugares reclinável em linho',d:'Vira cama de casal. Espuma D-23, estrutura de madeira de reflorestamento, suporta 110 kg por pessoa.',c:'Sala',s:'shopee',p:1217.16,de:1,pix:1,url:'https://s.shopee.com.br/8AYLw3MP30',img:'fotos/cf01.jpg',mais:['fotos/cf01-medidas.jpg'],ic:'sofa',col:'#efdccb',f:1},
  {id:'bn01',k:'BN01',n:'Armário espelheira Cleópatra com porta',d:'Espelho com porta e prateleiras laterais. Cores: branco com amadeirado, branco ou preto.',c:'Banheiro',s:'shopee',p:123.49,de:1,pix:1,url:'https://s.shopee.com.br/6AnHY7W52O',img:'fotos/bn01.jpg',mais:['fotos/bn01-branco.jpg','fotos/bn01-preto.jpg'],ic:'org',col:'#e3ddd4'},
@@ -44,13 +44,13 @@ window.PRODUTOS = [
  {id:'cz03',k:'CZ03',n:'Porta-temperos giratório',d:'Gira 360° e vem com potes de vidro e tampa dosadora. Versões com 6, 9 ou 12 potes.',c:'Cozinha',s:'shopee',p:27.99,de:1,url:'https://s.shopee.com.br/3VmWSXNK1u',img:'fotos/cz03.jpg',ic:'org',col:'#dde3dc'},
  {id:'cz04',k:'CZ04',n:'Torneira giratória com braço articulado',d:'Dois modos de jato. Modelos de parede ou mesa em preto, cinza ou prata.',c:'Cozinha',s:'shopee',p:25.99,de:1,url:'https://s.shopee.com.br/7AfopHn1sA',img:'fotos/cz04.jpg',ic:'org',col:'#dde3dc'},
  {id:'cz07',k:'CZ07',n:'Jogo de taças Diamond 340 ml',d:'Taças de vidro trabalhado para água, suco ou vinho. Com 2, 4 ou 6 unidades.',c:'Cozinha',s:'shopee',p:18.89,de:1,url:'https://s.shopee.com.br/9AQzIKEWKT',img:'fotos/cz07.jpg',ic:'caneca',col:'#dde3dc'},
- {id:'cz08',k:'CZ08',n:'Kit 5 tigelas de vidro com tampa',d:'Cinco tamanhos que se encaixam, para guardar e servir. Confira as cores em estoque.',c:'Cozinha',s:'shopee',p:85.41,pix:1,url:'https://s.shopee.com.br/8fUihPGQLO',img:'fotos/cz08.jpg',mais:['fotos/cz08-vermelho.jpg'],ic:'panela',col:'#dde3dc'},
+ {id:'cz08',k:'CZ08',n:'Kit 5 tigelas de vidro com tampa',d:'Cinco tamanhos que se encaixam, para guardar e servir. Confira as cores em estoque.',c:'Cozinha',s:'shopee',p:24.90,pix:1,url:'https://s.shopee.com.br/8fUihPGQLO',img:'fotos/cz08.jpg',mais:['fotos/cz08-vermelho.jpg'],ic:'panela',col:'#dde3dc'},
 
  // Quarto
  {id:'qt01',k:'QT01',n:'Kit colcha casal box com 2 fronhas',d:'3 peças com babado e várias estampas para escolher.',c:'Quarto',s:'shopee',p:49.99,url:'https://s.shopee.com.br/1CeI7rqAy',img:'fotos/qt01.jpg',ic:'almofada',col:'#efe6da'},
  {id:'qt02',k:'QT02',n:'Jogo de lençol 400 fios toque acetinado',d:'Do berço ao king, em várias cores. Tecido de poliéster.',c:'Quarto',s:'shopee',p:38.90,de:1,url:'https://s.shopee.com.br/4fyTqiDKRH',img:'fotos/qt02.jpg',ic:'almofada',col:'#efe6da'},
- {id:'qt03',k:'QT03',n:'Cortina blackout 2,20 × 1,30 m',d:'Ajuda a barrar a luz no quarto ou na sala. Várias cores.',c:'Quarto',s:'shopee',p:35.90,de:1,url:'https://s.shopee.com.br/20xifowg9h',img:'fotos/qt03.jpg',ic:'toalha',col:'#efe6da'},
- {id:'qt04',k:'QT04',n:'Protetor de colchão impermeável',d:'Com elástico em toda a volta. Do mini berço ao king, em várias cores.',c:'Quarto',s:'shopee',p:23.90,de:1,url:'https://s.shopee.com.br/7AfuufYRqd',img:'fotos/qt04.jpg',mais:['fotos/qt04-liquido.jpg'],ic:'almofada',col:'#efe6da'},
+ {id:'qt03',k:'QT03',n:'Cortina blackout 2,20 × 1,30 m',d:'Ajuda a barrar a luz no quarto ou na sala. Várias cores.',c:'Quarto',s:'shopee',p:36.90,de:1,url:'https://s.shopee.com.br/20xifowg9h',img:'fotos/qt03.jpg',ic:'toalha',col:'#efe6da'},
+ {id:'qt04',k:'QT04',n:'Protetor de colchão impermeável',d:'Com elástico em toda a volta. Do mini berço ao king, em várias cores.',c:'Quarto',s:'shopee',p:34.90,de:1,url:'https://s.shopee.com.br/7AfuufYRqd',img:'fotos/qt04.jpg',mais:['fotos/qt04-liquido.jpg'],ic:'almofada',col:'#efe6da'},
 
  // Banheiro
  {id:'bn03',k:'BN03',n:'Kit 4 toalhas de banho 100% algodão',d:'70 × 130 cm. As cores vão sortidas, conforme o estoque da loja.',c:'Banheiro',s:'shopee',p:99.90,url:'https://s.shopee.com.br/9V3jbc84GU',img:'fotos/bn03.jpg',ic:'toalha',col:'#e3ddd4'},
@@ -71,7 +71,7 @@ window.PRODUTOS = [
  {id:'es01',k:'ES01',n:'Espremedor elétrico automático',d:'Para laranja, limão e tangerina. Modelos Clássico e Premium.',c:'Cozinha',s:'shopee',p:50.99,de:1,url:'https://s.shopee.com.br/AUwDfsHDWe',img:'fotos/es01.jpg',ic:'org',col:'#dde3dc'},
  {id:'gr01',k:'GR01',n:'Garrafa térmica de inox 1 L',d:'Com capinha protetora de silicone antiderrapante. Confira as cores em estoque.',c:'Cozinha',s:'shopee',p:32.99,url:'https://s.shopee.com.br/115613orNV',img:'fotos/gr01.jpg',ic:'garrafa',col:'#dde3dc'},
  {id:'ct01',k:'CT01',n:'Copo térmico 1200 ml com alça e canudo',d:'Em aço inoxidável, com canudo de metal. Confira as cores em estoque.',c:'Cozinha',s:'shopee',p:52.99,url:'https://s.shopee.com.br/7AfjLo2GBS',img:'fotos/ct01.jpg',ic:'caneca',col:'#dde3dc'},
- {id:'cb02',k:'CB02',n:'Jogo de lençol Queen 400 fios 4 peças',d:'Com elástico, toque macio e várias estampas. Para cama box Queen.',c:'Quarto',s:'shopee',p:62.90,url:'https://s.shopee.com.br/9zzowljj8Y',img:'fotos/cb02.jpg',ic:'almofada',col:'#efe6da'},
+ {id:'cb02',k:'CB02',n:'Jogo de lençol Queen 400 fios 4 peças',d:'Com elástico, toque macio e várias estampas. Para cama box Queen.',c:'Quarto',s:'shopee',p:64.90,url:'https://s.shopee.com.br/9zzowljj8Y',img:'fotos/cb02.jpg',ic:'almofada',col:'#efe6da'},
  {id:'cb01',k:'CB01',n:'Jogo de toalhas de banho 4 peças',d:'100% algodão, felpuda e macia. Várias combinações de cores.',c:'Banheiro',s:'shopee',p:74.90,url:'https://s.shopee.com.br/AKcfLNiSSa',img:'fotos/cb01.jpg',ic:'toalha',col:'#e3ddd4'},
  {id:'jd01',k:'JD01',n:'Mangueira de jardim reforçada',d:'De 5 a 50 metros, com engate, conector e esguicho.',c:'Jardim',s:'shopee',p:20.55,de:1,url:'https://s.shopee.com.br/5qAFzsp01H',img:'fotos/jd01.jpg',ic:'mangueira',col:'#dde3dc'},
  {id:'jd02',k:'JD02',n:'Kit 4 ferramentas de jardinagem',d:'Em aço carbono com cabo de madeira, para vasos, horta e jardim.',c:'Jardim',s:'shopee',p:27.92,url:'https://s.shopee.com.br/AUw5Xghp7d',img:'fotos/jd02.jpg',ic:'vaso',col:'#dde3dc'},
