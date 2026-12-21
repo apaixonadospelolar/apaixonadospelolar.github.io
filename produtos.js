@@ -45,12 +45,14 @@ window.PRODUTOS = [
  {id:'cz04',k:'CZ04',n:'Torneira giratória com braço articulado',d:'Dois modos de jato. Modelos de parede ou mesa em preto, cinza ou prata.',c:'Cozinha',s:'shopee',p:25.99,de:1,url:'https://s.shopee.com.br/7AfopHn1sA',img:'fotos/cz04.jpg',ic:'org',col:'#dde3dc'},
  {id:'cz07',k:'CZ07',n:'Jogo de taças Diamond 340 ml',d:'Taças de vidro trabalhado para água, suco ou vinho. Com 2, 4 ou 6 unidades.',c:'Cozinha',s:'shopee',p:18.89,de:1,url:'https://s.shopee.com.br/9AQzIKEWKT',img:'fotos/cz07.jpg',ic:'caneca',col:'#dde3dc'},
  {id:'cz08',k:'CZ08',n:'Kit 5 tigelas de vidro com tampa',d:'Cinco tamanhos que se encaixam, para guardar e servir. Confira as cores em estoque.',c:'Cozinha',s:'shopee',p:24.90,pix:1,url:'https://s.shopee.com.br/8fUihPGQLO',img:'fotos/cz08.jpg',mais:['fotos/cz08-vermelho.jpg'],ic:'panela',col:'#dde3dc'},
+ {id:'cz09',k:'CZ09',n:'Mini processador sem fio 250 ml',d:'Para alho, cebola e temperos. Com 3 lâminas e cabo USB; o adaptador de tomada não vem junto.',c:'Cozinha',s:'shopee',p:22.99,url:'https://s.shopee.com.br/W9AJ18pkJ',img:'fotos/cz09.jpg',ic:'org',col:'#dde3dc'},
 
  // Quarto
  {id:'qt01',k:'QT01',n:'Kit colcha casal box com 2 fronhas',d:'3 peças com babado e várias estampas para escolher.',c:'Quarto',s:'shopee',p:49.99,url:'https://s.shopee.com.br/1CeI7rqAy',img:'fotos/qt01.jpg',ic:'almofada',col:'#efe6da'},
  {id:'qt02',k:'QT02',n:'Jogo de lençol 400 fios toque acetinado',d:'Do berço ao king, em várias cores. Tecido de poliéster.',c:'Quarto',s:'shopee',p:38.90,de:1,url:'https://s.shopee.com.br/4fyTqiDKRH',img:'fotos/qt02.jpg',ic:'almofada',col:'#efe6da'},
  {id:'qt03',k:'QT03',n:'Cortina blackout 2,20 × 1,30 m',d:'Ajuda a barrar a luz no quarto ou na sala. Várias cores.',c:'Quarto',s:'shopee',p:36.90,de:1,url:'https://s.shopee.com.br/20xifowg9h',img:'fotos/qt03.jpg',ic:'toalha',col:'#efe6da'},
  {id:'qt04',k:'QT04',n:'Protetor de colchão impermeável',d:'Com elástico em toda a volta. Do mini berço ao king, em várias cores.',c:'Quarto',s:'shopee',p:34.90,de:1,url:'https://s.shopee.com.br/7AfuufYRqd',img:'fotos/qt04.jpg',mais:['fotos/qt04-liquido.jpg'],ic:'almofada',col:'#efe6da'},
+ {id:'qt05',k:'QT05',n:'Mini umidificador com luz 220 ml',d:'Pequeno, para a mesa ou o quarto. Dois modos de névoa e cabo USB incluso.',c:'Quarto',s:'shopee',p:17.99,de:1,url:'https://s.shopee.com.br/W9AIzMqAr',img:'fotos/qt05.jpg',ic:'almofada',col:'#efe6da'},
 
  // Banheiro
  {id:'bn03',k:'BN03',n:'Kit 4 toalhas de banho 100% algodão',d:'70 × 130 cm. As cores vão sortidas, conforme o estoque da loja.',c:'Banheiro',s:'shopee',p:99.90,url:'https://s.shopee.com.br/9V3jbc84GU',img:'fotos/bn03.jpg',ic:'toalha',col:'#e3ddd4'},
@@ -62,7 +64,7 @@ window.PRODUTOS = [
  {id:'or03',k:'OR03',n:'Colmeia organizadora de gavetas',d:'Divide roupas, meias e peças íntimas. Tamanhos P, M e G, em kits de 2 a 10.',c:'Organização',s:'shopee',p:19.90,de:1,url:'https://s.shopee.com.br/6q34W3ZiWX',img:'fotos/or03.jpg',mais:['fotos/or03-tipos.jpg'],ic:'org',col:'#e3ddd4'},
 
  // Limpeza
- {id:'lp01',k:'LP01',n:'Percarbonato tira-manchas Calisul',d:'Sem cloro, para roupas brancas e coloridas. Embalagens de 500 g a 3 kg.',c:'Limpeza',s:'shopee',p:39.90,de:1,url:'https://s.shopee.com.br/7KzL6yXoVg',img:'fotos/lp01.jpg',mais:['fotos/lp01-antes.jpg'],ic:'mop',col:'#dde3dc'},
+ {id:'lp01',k:'LP01',n:'Percarbonato tira-manchas Calisul',d:'Sem cloro, para roupas brancas e coloridas. Embalagens de 500 g, 1 kg e 2 kg.',c:'Limpeza',s:'shopee',p:16.49,de:1,url:'https://s.shopee.com.br/1CthxnZOT',img:'fotos/lp01-novo.jpg',ic:'mop',col:'#dde3dc'},
 
  // Produtos que já estavam no Linktree
  {id:'sf01',k:'SF01',n:'Sofá-cama Sérvia 2,00 m em linho',d:'Bege, da King House. Vira cama para receber visitas. Preço com o cupom da loja.',c:'Sala',s:'shopee',p:1126.59,pix:1,url:'https://s.shopee.com.br/AKcl6au7yF',img:'fotos/sf01.jpg',ic:'sofa',col:'#efdccb'},
