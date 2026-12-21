@@ -59,7 +59,7 @@ window.PRODUTOS = [
  // Organização
  {id:'or01',k:'OR01',n:'Sapateira com 9 prateleiras para 24 pares',d:'Com capa de tecido TNT. 158 × 60 × 30 cm.',c:'Organização',s:'shopee',p:57.99,url:'https://s.shopee.com.br/3B9g40dpHO',img:'fotos/or01.jpg',ic:'org',col:'#e3ddd4'},
  {id:'or02',k:'OR02',n:'Organizador móvel com rodinhas',d:'Para cozinha, banheiro ou lavanderia. Preto ou branco, em mais de um tamanho.',c:'Organização',s:'shopee',p:42.97,de:1,url:'https://s.shopee.com.br/40in3YEFdd',img:'fotos/or02.jpg',ic:'org',col:'#e3ddd4'},
- {id:'or03',k:'OR03',n:'Colmeia organizadora de gavetas',d:'Divide roupas, meias e peças íntimas. Tamanhos P, M, G e GG, em kits de 2 a 10.',c:'Organização',s:'shopee',p:19.90,de:1,url:'https://s.shopee.com.br/6q34W3ZiWX',img:'fotos/or03.jpg',mais:['fotos/or03-tipos.jpg'],ic:'org',col:'#e3ddd4'},
+ {id:'or03',k:'OR03',n:'Colmeia organizadora de gavetas',d:'Divide roupas, meias e peças íntimas. Tamanhos P, M e G, em kits de 2 a 10.',c:'Organização',s:'shopee',p:19.90,de:1,url:'https://s.shopee.com.br/6q34W3ZiWX',img:'fotos/or03.jpg',mais:['fotos/or03-tipos.jpg'],ic:'org',col:'#e3ddd4'},
 
  // Limpeza
  {id:'lp01',k:'LP01',n:'Percarbonato tira-manchas Calisul',d:'Sem cloro, para roupas brancas e coloridas. Embalagens de 500 g a 3 kg.',c:'Limpeza',s:'shopee',p:39.90,de:1,url:'https://s.shopee.com.br/7KzL6yXoVg',img:'fotos/lp01.jpg',mais:['fotos/lp01-antes.jpg'],ic:'mop',col:'#dde3dc'},
