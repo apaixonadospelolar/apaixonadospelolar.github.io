@@ -23,6 +23,7 @@ window.CONTATO = {
 };
 
 // Preços conferidos na Shopee em 18/12/2026 às 21h40. CB02 entra em oferta relâmpago às 00h de 19/12 (conferir). CZ08: só a cor Colorido em estoque.
+// Mercado Livre (s:'ml'): 10 produtos incluídos em 22/12/2026, preços conferidos no mesmo dia à tarde. Links meli.la só na página e nas redes cadastradas, nunca no Canal do WhatsApp.
 window.PRODUTOS = [
  {id:'cf01',k:'CF01',n:'Sofá-cama Esther 3 lugares reclinável em linho',d:'Vira cama de casal. Espuma D-23, estrutura de madeira de reflorestamento, suporta 110 kg por pessoa.',c:'Sala',s:'shopee',p:1217.16,de:1,pix:1,url:'https://s.shopee.com.br/8AYLw3MP30',img:'fotos/cf01.jpg',mais:['fotos/cf01-medidas.jpg'],ic:'sofa',col:'#efdccb',f:1},
  {id:'bn01',k:'BN01',n:'Armário espelheira Cleópatra com porta',d:'Espelho com porta e prateleiras laterais. Cores: branco com amadeirado, branco ou preto.',c:'Banheiro',s:'shopee',p:123.49,de:1,pix:1,url:'https://s.shopee.com.br/6AnHY7W52O',img:'fotos/bn01.jpg',mais:['fotos/bn01-branco.jpg','fotos/bn01-preto.jpg'],ic:'org',col:'#e3ddd4'},
@@ -46,6 +47,11 @@ window.PRODUTOS = [
  {id:'cz07',k:'CZ07',n:'Jogo de taças Diamond 340 ml',d:'Taças de vidro trabalhado para água, suco ou vinho. Com 2, 4 ou 6 unidades.',c:'Cozinha',s:'shopee',p:18.89,de:1,url:'https://s.shopee.com.br/9AQzIKEWKT',img:'fotos/cz07.jpg',ic:'caneca',col:'#dde3dc'},
  {id:'cz08',k:'CZ08',n:'Kit 5 tigelas de vidro com tampa',d:'Cinco tamanhos que se encaixam, para guardar e servir. Confira as cores em estoque.',c:'Cozinha',s:'shopee',p:24.90,pix:1,url:'https://s.shopee.com.br/8fUihPGQLO',img:'fotos/cz08.jpg',mais:['fotos/cz08-vermelho.jpg'],ic:'panela',col:'#dde3dc'},
  {id:'cz09',k:'CZ09',n:'Mini processador sem fio 250 ml',d:'Para alho, cebola e temperos. Com 3 lâminas e cabo USB; o adaptador de tomada não vem junto.',c:'Cozinha',s:'shopee',p:22.99,url:'https://s.shopee.com.br/W9AJ18pkJ',img:'fotos/cz09.jpg',ic:'org',col:'#dde3dc'},
+ {id:'cz10',k:'CZ10',n:'Kit 20 potes de 500 ml com tampa',d:'Para marmita e para guardar comida. Vão ao micro-ondas, ao freezer e à lava-louças. 13,5 × 9,5 × 6 cm.',c:'Cozinha',s:'ml',p:39.90,url:'https://meli.la/1TT3SCH',img:'fotos/cz10.jpg',ic:'org',col:'#dde3dc'},
+ {id:'cz11',k:'CZ11',n:'Jogo de 6 copos long drink 255 ml',d:'Copos de vidro Ruvolo para água, suco ou drinks. 12,6 cm de altura. Vão à lava-louças.',c:'Cozinha',s:'ml',p:23.95,url:'https://meli.la/2ggQG4w',img:'fotos/cz11.jpg',ic:'caneca',col:'#dde3dc'},
+ {id:'cz12',k:'CZ12',n:'Faqueiro Tramontina Búzios 24 peças',d:'Todo em aço inox, com cabo de inox. Pode ir à lava-louças.',c:'Cozinha',s:'ml',p:75.99,url:'https://meli.la/18E7w8f',img:'fotos/cz12.jpg',ic:'panela',col:'#dde3dc'},
+ {id:'cz13',k:'CZ13',n:'Kit caipirinha inox 7 peças',d:'Com coqueteleira de 750 ml, dosador, colher, coador, pilão e pinça de gelo.',c:'Cozinha',s:'ml',p:71.01,url:'https://meli.la/2Dms6fQ',img:'fotos/cz13.jpg',ic:'caneca',col:'#dde3dc'},
+ {id:'cz14',k:'CZ14',n:'Porta-talheres de inox com 4 divisões',d:'Para escorrer e organizar talheres ao lado da pia. 13 × 18 × 8 cm.',c:'Cozinha',s:'ml',p:27.48,url:'https://meli.la/1ZD71Wv',img:'fotos/cz14.jpg',ic:'org',col:'#dde3dc'},
 
  // Quarto
  {id:'qt01',k:'QT01',n:'Kit colcha casal box com 2 fronhas',d:'3 peças com babado e várias estampas para escolher.',c:'Quarto',s:'shopee',p:49.99,url:'https://s.shopee.com.br/1CeI7rqAy',img:'fotos/qt01.jpg',ic:'almofada',col:'#efe6da'},
@@ -53,18 +59,23 @@ window.PRODUTOS = [
  {id:'qt03',k:'QT03',n:'Cortina blackout 2,20 × 1,30 m',d:'Ajuda a barrar a luz no quarto ou na sala. Várias cores.',c:'Quarto',s:'shopee',p:36.90,de:1,url:'https://s.shopee.com.br/20xifowg9h',img:'fotos/qt03.jpg',ic:'toalha',col:'#efe6da'},
  {id:'qt04',k:'QT04',n:'Protetor de colchão impermeável',d:'Com elástico em toda a volta. Do mini berço ao king, em várias cores.',c:'Quarto',s:'shopee',p:34.90,de:1,url:'https://s.shopee.com.br/7AfuufYRqd',img:'fotos/qt04.jpg',mais:['fotos/qt04-liquido.jpg'],ic:'almofada',col:'#efe6da'},
  {id:'qt05',k:'QT05',n:'Mini umidificador com luz 220 ml',d:'Pequeno, para a mesa ou o quarto. Dois modos de névoa e cabo USB incluso.',c:'Quarto',s:'shopee',p:17.99,de:1,url:'https://s.shopee.com.br/W9AIzMqAr',img:'fotos/qt05.jpg',ic:'almofada',col:'#efe6da'},
+ {id:'qt06',k:'QT06',n:'Luminária de LED com sensor 60 cm',d:'Acende com o movimento, recarrega no USB e é autoadesiva. Para armário, cozinha ou quarto. Confira a cor da luz na loja.',c:'Quarto',s:'ml',p:34.88,url:'https://meli.la/233odyg',img:'fotos/qt06.jpg',ic:'lumi',col:'#efe6da'},
 
  // Banheiro
  {id:'bn03',k:'BN03',n:'Kit 4 toalhas de banho 100% algodão',d:'70 × 130 cm. As cores vão sortidas, conforme o estoque da loja.',c:'Banheiro',s:'shopee',p:99.90,url:'https://s.shopee.com.br/9V3jbc84GU',img:'fotos/bn03.jpg',ic:'toalha',col:'#e3ddd4'},
  {id:'bn04',k:'BN04',n:'Kit escova sanitária com base e 8 esponjas',d:'Refil descartável. Para usar na parede ou no chão. Na loja, escolha "Escova+Base+8 Esponja".',c:'Banheiro',s:'shopee',p:49.90,url:'https://s.shopee.com.br/4fyTqmpist',img:'fotos/bn04.jpg',ic:'mop',col:'#e3ddd4'},
+ {id:'bn05',k:'BN05',n:'Espelho redondo com LED frio 50 cm',d:'De parede, com vidro de 3 mm. Funciona em 127 e 220 V. Para banheiro ou quarto.',c:'Banheiro',s:'ml',p:64.60,url:'https://meli.la/2tNUfUh',img:'fotos/bn05.jpg',ic:'org',col:'#e3ddd4'},
 
  // Organização
  {id:'or01',k:'OR01',n:'Sapateira com 9 prateleiras para 24 pares',d:'Com capa de tecido TNT. 158 × 60 × 30 cm.',c:'Organização',s:'shopee',p:57.99,url:'https://s.shopee.com.br/3B9g40dpHO',img:'fotos/or01.jpg',ic:'org',col:'#e3ddd4'},
  {id:'or02',k:'OR02',n:'Organizador móvel com rodinhas',d:'Para cozinha, banheiro ou lavanderia. Preto ou branco, em mais de um tamanho.',c:'Organização',s:'shopee',p:42.97,de:1,url:'https://s.shopee.com.br/40in3YEFdd',img:'fotos/or02.jpg',ic:'org',col:'#e3ddd4'},
  {id:'or03',k:'OR03',n:'Colmeia organizadora de gavetas',d:'Divide roupas, meias e peças íntimas. Tamanhos P, M e G, em kits de 2 a 10.',c:'Organização',s:'shopee',p:19.90,de:1,url:'https://s.shopee.com.br/6q34W3ZiWX',img:'fotos/or03.jpg',mais:['fotos/or03-tipos.jpg'],ic:'org',col:'#e3ddd4'},
+ {id:'or04',k:'OR04',n:'Kit 3 cestos de bambu com forro',d:'Três tamanhos, com forro de tecido que sai para lavar. O maior tem 26 × 18 × 12 cm.',c:'Organização',s:'ml',p:47.90,url:'https://meli.la/2giTsfJ',img:'fotos/or04.jpg',ic:'org',col:'#dde3dc'},
 
  // Limpeza
  {id:'lp01',k:'LP01',n:'Percarbonato tira-manchas Calisul',d:'Sem cloro, para roupas brancas e coloridas. Embalagens de 500 g, 1 kg e 2 kg.',c:'Limpeza',s:'shopee',p:16.49,de:1,url:'https://s.shopee.com.br/1CthxnZOT',img:'fotos/lp01-novo.jpg',ic:'mop',col:'#dde3dc'},
+ {id:'lp02',k:'LP02',n:'Balde dobrável 10 L',d:'De plástico e silicone, dobra para guardar em pouco espaço. Aberto, tem 24,5 cm de altura e 30 cm de diâmetro.',c:'Limpeza',s:'ml',p:29.90,url:'https://meli.la/2HDS1Mu',img:'fotos/lp02.jpg',ic:'mop',col:'#dde3dc'},
+ {id:'lp03',k:'LP03',n:'Varal suspenso de inox com 40 prendedores',d:'Para meias, roupas íntimas, panos de prato e roupas de bebê. 35 × 27 cm, aguenta até 1 kg.',c:'Limpeza',s:'ml',p:23.49,url:'https://meli.la/1ngHMTG',img:'fotos/lp03.jpg',ic:'mop',col:'#dde3dc'},
 
  // Produtos que já estavam no Linktree
  {id:'sf01',k:'SF01',n:'Sofá-cama Sérvia 2,00 m em linho',d:'Bege, da King House. Vira cama para receber visitas. Preço com o cupom da loja.',c:'Sala',s:'shopee',p:1126.59,pix:1,url:'https://s.shopee.com.br/AKcl6au7yF',img:'fotos/sf01.jpg',ic:'sofa',col:'#efdccb'},
